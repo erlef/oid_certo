@@ -53,7 +53,7 @@ defmodule OIDCerto.MixProject do
       {:mime, "~> 2.0"},
       {:optimus, "~> 0.6.0"},
       {:plug, "~> 1.17"},
-      {:req, "~> 0.5.10"},
+      {:req, "~> 0.7.5"},
       {:reverse_proxy_plug, "~> 3.0"},
       {:styler, "~> 1.4", only: [:dev, :test], runtime: false},
       {:wallaby, "~> 0.31.0"}
